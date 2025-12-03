@@ -1,0 +1,32 @@
+{
+    "teams": [
+        {
+            "id": 701,
+            "name": "Falcons",
+            "players": [
+                {
+                    "id": 2001,
+                    "name": "Sophia"
+                },
+                {
+                    "id": 2002,
+                    "name": "Ethan"
+                }
+            ]
+        },
+        {
+            "id": 702,
+            "name": "Jaguars",
+            "players": [
+                {
+                    "id": 2101,
+                    "name": "Isabella"
+                },
+                {
+                    "id": 2102,
+                    "name": "Mason"
+                }
+            ]
+        }
+    ]
+}

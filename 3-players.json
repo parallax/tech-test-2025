@@ -1,0 +1,28 @@
+{
+    "teams": [
+        {
+            "id": 801,
+            "name": "Eagles",
+            "players": [
+                {
+                    "id": 3001,
+                    "name": "Noah"
+                },
+                {
+                    "id": 3002,
+                    "name": "Olivia"
+                }
+            ]
+        },
+        {
+            "id": 802,
+            "name": "Panthers",
+            "players": [
+                {
+                    "id": 3101,
+                    "name": "Liam"
+                }
+            ]
+        }
+    ]
+}

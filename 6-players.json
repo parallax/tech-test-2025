@@ -1,0 +1,46 @@
+{
+    "teams": [
+        {
+            "id": 101,
+            "name": "Eagles",
+            "players": [
+                {
+                    "id": 601,
+                    "name": "Mason"
+                },
+                {
+                    "id": 602,
+                    "name": "Ava"
+                }
+            ]
+        },
+        {
+            "id": 202,
+            "name": "Wolves",
+            "players": [
+                {
+                    "id": 701,
+                    "name": "Liam"
+                },
+                {
+                    "id": 702,
+                    "name": "Isabella"
+                }
+            ]
+        },
+        {
+            "id": 303,
+            "name": "Tigers",
+            "players": [
+                {
+                    "id": 801,
+                    "name": "Benjamin"
+                },
+                {
+                    "id": 802,
+                    "name": "Charlotte"
+                }
+            ]
+        }
+    ]
+}

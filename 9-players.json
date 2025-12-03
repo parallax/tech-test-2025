@@ -1,0 +1,70 @@
+{
+    "teams": [
+        {
+            "id": 123,
+            "name": "Falcons",
+            "players": [
+                {
+                    "id": 201,
+                    "name": "Liam"
+                },
+                {
+                    "id": 202,
+                    "name": "Olivia"
+                }
+            ]
+        },
+        {
+            "id": 456,
+            "name": "Panthers",
+            "players": [
+                {
+                    "id": 301,
+                    "name": "Noah"
+                },
+                {
+                    "id": 302,
+                    "name": "Emma"
+                }
+            ]
+        },
+        {
+            "id": 789,
+            "name": "Sharks",
+            "players": [
+                {
+                    "id": 401,
+                    "name": "Ethan"
+                },
+                {
+                    "id": 402,
+                    "name": "Ava"
+                }
+            ]
+        },
+        {
+            "id": 321,
+            "name": "Bears",
+            "players": [
+                {
+                    "id": 501,
+                    "name": "Lucas"
+                },
+                {
+                    "id": 502,
+                    "name": "Sophia"
+                }
+            ]
+        },
+        {
+            "id": 654,
+            "name": "Jaguars",
+            "players": [
+                {
+                    "id": 601,
+                    "name": "Mason"
+                }
+            ]
+        }
+    ]
+}

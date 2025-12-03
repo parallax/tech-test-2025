@@ -1,0 +1,74 @@
+{
+    "teams": [
+        {
+            "id": 581,
+            "name": "Eagles",
+            "players": [
+                {
+                    "id": 101,
+                    "name": "Sofia"
+                },
+                {
+                    "id": 382,
+                    "name": "Jamal"
+                }
+            ]
+        },
+        {
+            "id": 782,
+            "name": "Tigers",
+            "players": [
+                {
+                    "id": 549,
+                    "name": "Wei"
+                },
+                {
+                    "id": 314,
+                    "name": "Fatima"
+                }
+            ]
+        },
+        {
+            "id": 863,
+            "name": "Hawks",
+            "players": [
+                {
+                    "id": 427,
+                    "name": "Aisha"
+                },
+                {
+                    "id": 691,
+                    "name": "Sven"
+                }
+            ]
+        },
+        {
+            "id": 259,
+            "name": "Wolves",
+            "players": [
+                {
+                    "id": 738,
+                    "name": "Priya"
+                },
+                {
+                    "id": 504,
+                    "name": "Diego"
+                }
+            ]
+        },
+        {
+            "id": 396,
+            "name": "Lions",
+            "players": [
+                {
+                    "id": 426,
+                    "name": "Yuki"
+                },
+                {
+                    "id": 571,
+                    "name": "Kwame"
+                }
+            ]
+        }
+    ]
+}

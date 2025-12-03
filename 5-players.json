@@ -1,0 +1,42 @@
+{
+    "teams": [
+        {
+            "id": 501,
+            "name": "Hawks",
+            "players": [
+                {
+                    "id": 1001,
+                    "name": "Emma"
+                },
+                {
+                    "id": 1002,
+                    "name": "Noah"
+                }
+            ]
+        },
+        {
+            "id": 502,
+            "name": "Panthers",
+            "players": [
+                {
+                    "id": 1101,
+                    "name": "Olivia"
+                },
+                {
+                    "id": 1102,
+                    "name": "Lucas"
+                }
+            ]
+        },
+        {
+            "id": 503,
+            "name": "Sharks",
+            "players": [
+                {
+                    "id": 1201,
+                    "name": "Sophia"
+                }
+            ]
+        }
+    ]
+}
