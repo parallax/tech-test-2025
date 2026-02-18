@@ -2,7 +2,7 @@
 
 ## Time allowed
 
-**2 hours**
+**45 mins**
 
 ## Background context
 
@@ -10,15 +10,15 @@ We have been tasked with developing a digital game for a client, focused on team
 
 ## Set Up
 
-Spend at least 15 minutes reading and talking through the problem / potential solutions before jumping into code. Write stuff down, use a whiteboard or ask questions!
+Read and talk through the problem / potential solutions before jumping into solutions. Write stuff down, use a whiteboard or ask questions!
 
-Once you're happy, get set up with your tech stack of choice, we mainly use NextJS or Laravel but please use whatever tech stack you are most comfortable with.
-
-After you have finished your notes & planning, we encourage the use of AI tooling to work through the task, but you will be required to talk through your understanding of any generated code. This can be ChatGPT, Cursor, Claude Code, whatever you would use in your normal day to day workflow.
+You are strongly encouraged to research during the task (Google, documentation, etc.). Be prepared to talk through what you looked up and why.
 
 ## The Task
 
-We need to be able to accommodate any number of teams and player numbers. Our test data has groups of 3-10 players divided into teams of 2. Each of these players needs to play a 1-on-1 game against a player from another team. Generate a list of match-ups for the given players.
+- Our test data is made up of 7 players, divided into teams.
+- Each team has up to 2 players.
+- Each of these players needs to play a 1-on-1 game against a player from another team.
 
 ## Requirements
 
@@ -31,7 +31,6 @@ We need to be able to accommodate any number of teams and player numbers. Our te
 
 ## Deliverables
 
-- Landing page that displays at least one team configuration from the examples provided.
-- Button to run the matchmaking algorithm.
-- A view to show the solved matchmaking results.
-- Unit test around the matchmaking function that passes for all the provided json test cases.
+- Produce a valid set of matches for the 7 players.
+- Talk through your reasoning and approach, including an explanation of why your match-ups satisfy the requirements.
+- A high-level solution outline (notes or pseudocode is fine) of how you would generalise your approach for a much larger number of players.
